@@ -1,0 +1,310 @@
+{
+  "sector": "banking",
+  "label": "Banking",
+  "capturedAt": "2026-08-04",
+  "engine": "axe-core",
+  "engineVersion": "4.10.3",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "image": {
+    "src": "/shots/banking.jpg",
+    "width": 1440,
+    "height": 4366
+  },
+  "totals": {
+    "rules": 3,
+    "instances": 21,
+    "critical": 0
+  },
+  "violations": [
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "help": "Document should have one main landmark",
+      "description": "Ensure the document has a main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "html",
+          "html": "<html lang=\"en\">",
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark",
+          "global": false,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 3000
+          }
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "description": "Ensure all page content is contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 19,
+      "drawable": 18,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".gds-fdic-sign--horizontal",
+          "html": "<img _ngcontent-web-shell-c3152568354=\"\" alt=\"FDIC-Insured - Backed by the full faith and credit of the U.S. Government\" lang=\"en-US\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABKQAAAAwCAMAAAAYRVKkAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAACfUExURUdwTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAyVgAAAAAAAAAyVQAyVgAAAAAzVwAAAAAxVQA3VwAyVgAvVwAyVgAzVgAyVgAAAAAvTwAAAAAyVwAzVgA/TwAxVQAxVgAyVgAzVwA1WgAyVQAxVQAzVQAzVQAvWgAxVgAxVwAzVwAzVQAyVgAAAPh2h8AAAAAzdFJOUwDvcIAQ32Agv0DPnzBQr5C/j7Df339AoIAg7yBwn89vEF9gUBCQoH+vMGCPj68wn6+PX6VidwwAABckSURBVHja7Fxrd9s2EhVIkAD4kuVElt3EeTRJt9u",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 522,
+            "y": 14,
+            "width": 396,
+            "height": 16
+          }
+        },
+        {
+          "selector": "label[for=\"ods-input-0\"]",
+          "html": "<label _ngcontent-web-shell-c2931505271=\"\" for=\"ods-input-0\" class=\"grv-shr-lib-textfield__label grv-shr-lib-text__body--tiny\">Username</label>",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 352,
+            "y": 131,
+            "width": 256,
+            "height": 19
+          }
+        },
+        {
+          "selector": "#ods-input-0",
+          "html": "<input _ngcontent-web-shell-c2931505271=\"\" type=\"text\" id=\"ods-input-0\" maxlength=\"50\" name=\"ods-input-0\" aria-label=\"Username\" aria-describedby=\"us-login-auth-error-user\" required=\"\" class=\"login-username grv-shr-lib-textfield__input ng-untouched ng-pristine ng-invalid\" aria-invalid=\"false\" data-initial-value=\"Username\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 352,
+            "y": 150,
+            "width": 256,
+            "height": 32
+          }
+        },
+        {
+          "selector": "label[for=\"ods-input-1\"]",
+          "html": "<label _ngcontent-web-shell-c2931505271=\"\" for=\"ods-input-1\" class=\"grv-shr-lib-textfield__label grv-shr-lib-text__body--tiny\">Password</label>",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 640,
+            "y": 131,
+            "width": 256,
+            "height": 19
+          }
+        },
+        {
+          "selector": "#ods-input-1",
+          "html": "<input _ngcontent-web-shell-c2931505271=\"\" type=\"password\" id=\"ods-input-1\" maxlength=\"64\" name=\"ods-input-1\" aria-label=\"Password\" aria-describedby=\"us-login-auth-error-pass\" required=\"\" class=\"login-password grv-shr-lib-textfield__input ng-untouched ng-pristine ng-invalid\" aria-invalid=\"false\" data-initial-value=\"Password\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 640,
+            "y": 150,
+            "width": 256,
+            "height": 32
+          }
+        },
+        {
+          "selector": "#rememberMe",
+          "html": "<input _ngcontent-web-shell-c2931505271=\"\" type=\"checkbox\" id=\"rememberMe\" name=\"rememberMe\" class=\"rem-checkbox ng-untouched ng-pristine ng-valid\" data-initial-value=\"\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 352,
+            "y": 192,
+            "width": 13,
+            "height": 14
+          }
+        },
+        {
+          "selector": "label[for=\"rememberMe\"]",
+          "html": "<label _ngcontent-web-shell-c2931505271=\"\" for=\"rememberMe\" class=\"grv-shr-lib-text__body--tiny\">Remember me</label>",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 369,
+            "y": 192,
+            "width": 77,
+            "height": 15
+          }
+        },
+        {
+          "selector": ".grv-shr-lib-row[_ngcontent-web-shell-c2931505271=\"\"]:nth-child(2) > .login-field.grv-shr-lib-col--sm-2[_ngcontent-web-shell-c2931505271=\"\"]:nth-child(2)",
+          "html": "<div _ngcontent-web-shell-c2931505271=\"\" class=\"grv-shr-lib-col--sm-2 login-field ng-star-inserted\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 624,
+            "y": 182,
+            "width": 288,
+            "height": 38
+          }
+        },
+        {
+          "selector": "#setUpAccess",
+          "html": "<a _ngcontent-web-shell-c2931505271=\"\" id=\"setUpAccess\" class=\"asset-link set-up-access grv-shr-lib-text__body--tiny\" data-initial-value=\"Set up online access\" href=\"https://redacted/\">Set up online access</a>",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 928,
+            "y": 191,
+            "width": 160,
+            "height": 18
+          }
+        },
+        {
+          "selector": "shared-cms-base-shared-component[data-lcp-priority=\"true\"]:nth-child(2)",
+          "html": "<shared-cms-base-shared-component data-lcp-priority=\"true\" class=\"legacy-component ng-star-inserted\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 0,
+            "y": 230,
+            "width": 1440,
+            "height": 480
+          }
+        },
+        {
+          "selector": ".ng-tns-c3316088401-0.grv-shr-lib-grid[_ngcontent-web-shell-c3316088401=\"\"] > .ng-tns-c3316088401-0.grv-shr-lib-row[_ngcontent-web-shell-c3316088401=\"\"]",
+          "html": "<div _ngcontent-web-shell-c3316088401=\"\" class=\"grv-shr-lib-row ng-tns-c3316088401-0\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 112,
+            "y": 710,
+            "width": 1216,
+            "height": 97
+          }
+        },
+        {
+          "selector": "shared-cms-base-shared-component:nth-child(4)",
+          "html": "<shared-cms-base-shared-component id=\"meet-capital-one\" tabindex=\"-1\" style=\"scroll-margin-top: 68px; display: block;\" class=\"legacy-component ng-star-inserted\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 0,
+            "y": 807,
+            "width": 1440,
+            "height": 419
+          }
+        },
+        {
+          "selector": "shared-cms-base-shared-component:nth-child(5)",
+          "html": "<shared-cms-base-shared-component id=\"meet-capital-one\" tabindex=\"-1\" style=\"scroll-margin-top: 68px; display: block;\" class=\"legacy-component ng-star-inserted\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 0,
+            "y": 1226,
+            "width": 1440,
+            "height": 1120
+          }
+        },
+        {
+          "selector": ".grv-shr-lib-row[_ngcontent-web-shell-c347514875=\"\"]:nth-child(1)",
+          "html": "<div _ngcontent-web-shell-c347514875=\"\" class=\"grv-shr-lib-row\"><div _ngcontent-web-shell-c347514875=\"\" class=\"grv-shr-lib-col headline\"><h2 _ngcontent-web-shell-c347514875=\"\" class=\"grv-shr-lib-text__heading--normal\"> DIGITAL TOOLS BUILT FOR EASE </h2></div></div>",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 112,
+            "y": 2418,
+            "width": 1216,
+            "height": 24
+          }
+        },
+        {
+          "selector": ".interactive-features-tablist",
+          "html": "<div _ngcontent-web-shell-c347514875=\"\" role=\"tablist\" class=\"interactive-features-tablist\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 144,
+            "y": 2442,
+            "width": 1152,
+            "height": 481
+          }
+        },
+        {
+          "selector": "#activeImage0",
+          "html": "<div _ngcontent-web-shell-c347514875=\"\" role=\"tabpanel\" class=\"feature-image activeImage0 ng-star-inserted\" id=\"activeImage0\" aria-labelledby=\"tab0\" style=\"background-image: url(&quot;https://redacted/ width: 100%;\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 544,
+            "y": 2442,
+            "width": 384,
+            "height": 481
+          }
+        },
+        {
+          "selector": ".grv-shr-lib-row[_ngcontent-web-shell-c347514875=\"\"]:nth-child(5)",
+          "html": "<div _ngcontent-web-shell-c347514875=\"\" class=\"grv-shr-lib-row\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 112,
+            "y": 2923,
+            "width": 1216,
+            "height": 48
+          }
+        },
+        {
+          "selector": "shared-cms-base-shared-component:nth-child(7)",
+          "html": "<shared-cms-base-shared-component id=\"meet-capital-one\" tabindex=\"-1\" style=\"scroll-margin-top: 68px; display: block;\" class=\"legacy-component ng-star-inserted\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 0,
+            "y": 3043,
+            "width": 1440,
+            "height": 556
+          }
+        }
+      ]
+    },
+    {
+      "id": "skip-link",
+      "impact": "moderate",
+      "help": "The skip-link target should exist and be focusable",
+      "description": "Ensure all skip links have a focusable target",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/skip-link?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 2,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 0,
+      "documentScoped": false,
+      "global": false,
+      "html": "<a _ngcontent-web-shell-c1855419180=\"\" href=\"#default-id\" class=\"site-header__skip-nav\"> Skip to main content\n</a>",
+      "selector": ".site-header__skip-nav",
+      "nodes": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Copy this to sites.config.json and put real URLs in it. sites.config.json is gitignored on purpose: the interface anonymises the sites it scanned, so publishing the mapping in the repo would undo that. Only the capture and verify scripts read this file. The built app never sees it.",
+
+  "sectors": [
+    {
+      "id": "retail",
+      "label": "Retail",
+      "candidates": [
+        "https://example-retailer.com/",
+        "https://another-retailer.com/",
+        "https://a-third-retailer.com/"
+      ]
+    },
+    {
+      "id": "banking",
+      "label": "Banking",
+      "candidates": ["https://example-bank.com/", "https://another-bank.com/"]
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "candidates": ["https://example-airline.com/", "https://example-rail.com/"]
+    },
+    {
+      "id": "news",
+      "label": "News",
+      "candidates": ["https://example-news.com/", "https://another-news.com/"]
+    }
+  ],
+
+  "_probeExtraCandidates": "Optional. Extra URLs per sector for scripts/probe.mjs to try, on top of the candidates above.",
+  "probeExtraCandidates": {
+    "banking": ["https://a-fourth-bank.com/"]
+  },
+
+  "_companyTerms": "Brand strings scripts/verify.mjs greps for, to prove none of them reached public/data. Include anything the domain redaction would miss, such as a trading name that is not in the URL.",
+  "companyTerms": ["example-retailer", "example bank", "example-airline"]
+}

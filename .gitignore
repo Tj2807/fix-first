@@ -1,0 +1,11 @@
+node_modules
+.next
+.vercel
+out
+align-*.png
+*.tsbuildinfo
+next-env.d.ts
+
+# The sites scanned are anonymised in the interface. Keeping the mapping out of the
+# repo is the same decision applied twice. See sites.config.example.json.
+sites.config.json

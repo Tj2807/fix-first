@@ -1,0 +1,128 @@
+@import 'tailwindcss';
+
+/*
+  Palette read off deque.com on 4 August 2026. See BRAND.md for the token by token
+  mapping and for the one deliberate departure (their action colour is a red, which would
+  collide with the critical severity colour, so interactive states use their blue).
+*/
+@theme {
+  --color-ink: #282a26;
+  --color-surface: #ffffff;
+  --color-canvas: #f6f3ee;
+  --color-canvas-alt: #f6f3ed;
+  --color-sunken: #e7e3db;
+  --color-muted: #59534a;
+  --color-line: #d6d1c7;
+  --color-line-strong: #a29b8d;
+  --color-accent: #2e5f7a;
+  --color-accent-dark: #193443;
+  --color-brand: #cc463b;
+
+  --color-critical: #b3261e;
+  --color-serious: #a85400;
+  --color-moderate: #6e5900;
+  --color-minor: #59534a;
+
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  /* Nothing below 12px anywhere, and 12px is reserved for badge text. */
+  --text-badge: 0.75rem;
+  --text-meta: 0.8125rem;
+  --text-body: 0.9375rem;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* A visible focus ring everywhere, never removed. */
+:where(a, button, input, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/*
+  The overlay marks. Positioned in percentages of the capture, so they stay on their
+  element at any container width without a resize listener.
+*/
+.mark {
+  position: absolute;
+  box-sizing: border-box;
+  border-width: 2px;
+  border-style: solid;
+  pointer-events: none;
+}
+
+.mark[data-impact='critical'] {
+  border-color: var(--color-critical);
+  background: color-mix(in srgb, var(--color-critical) 8%, transparent);
+}
+.mark[data-impact='serious'] {
+  border-color: var(--color-serious);
+  background: color-mix(in srgb, var(--color-serious) 8%, transparent);
+}
+.mark[data-impact='moderate'] {
+  border-color: var(--color-moderate);
+  background: color-mix(in srgb, var(--color-moderate) 8%, transparent);
+}
+.mark[data-impact='minor'] {
+  border-color: var(--color-minor);
+  background: color-mix(in srgb, var(--color-minor) 8%, transparent);
+}
+
+.mark[data-state='hovered'] {
+  background: color-mix(in srgb, currentColor 0%, transparent);
+  filter: saturate(1.4);
+  border-width: 3px;
+}
+
+.mark[data-state='selected'] {
+  border-width: 3px;
+  box-shadow: 0 0 0 3px var(--color-surface);
+}
+
+/* One pulse on selection, 600ms, then it stops. No permanent animation anywhere. */
+.mark[data-pulse='true'] {
+  animation: mark-pulse 600ms ease-out 1;
+}
+
+@keyframes mark-pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 currentColor;
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 6px color-mix(in srgb, currentColor 25%, transparent);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mark[data-pulse='true'] {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+dialog::backdrop {
+  background: rgb(40 42 38 / 0.55);
+}

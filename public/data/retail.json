@@ -1,0 +1,603 @@
+{
+  "sector": "retail",
+  "label": "Retail",
+  "capturedAt": "2026-08-04",
+  "engine": "axe-core",
+  "engineVersion": "4.10.3",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "image": {
+    "src": "/shots/retail.jpg",
+    "width": 1440,
+    "height": 5143
+  },
+  "totals": {
+    "rules": 14,
+    "instances": 29,
+    "critical": 2
+  },
+  "violations": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "help": "ARIA role should be appropriate for the element",
+      "description": "Ensure role attribute has an appropriate value for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-role?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 0,
+      "documentScoped": false,
+      "global": false,
+      "html": "<label class=\"js-pdp-sr-announcement esc sr-only\" aria-live=\"polite\" role=\"status\" aria-atomic=\"true\" data-text=\"combobox collapsed\"></label>",
+      "selector": ".col-xl-4 > .site-search.app-search > .js-pdp-sr-announcement.esc.sr-only",
+      "nodes": []
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "effort": 2,
+      "effortAssumed": false,
+      "instances": 6,
+      "drawable": 6,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".slick-current.slick-active[data-slick-index=\"0\"] > div > .d-block.h-100[data-scategory=\"WM\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-text > p > strong > .redacted-magenta",
+          "html": "<span class=\"redacted-magenta\">Save £150.</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.82 (foreground color: #e5006d, background color: #e9eaeb, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 44,
+            "y": 1780,
+            "width": 66,
+            "height": 17
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"1\"][aria-hidden=\"false\"] > div > .d-block.h-100[data-scategory=\"VS\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-text > p > strong > .redacted-magenta",
+          "html": "<span class=\"redacted-magenta\">Save up to 15%</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.82 (foreground color: #e5006d, background color: #e9eaeb, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 399,
+            "y": 1780,
+            "width": 92,
+            "height": 17
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"2\"][aria-hidden=\"false\"] > div > .d-block.h-100[data-scategory=\"COM\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-text > p > strong > .redacted-magenta",
+          "html": "<span class=\"redacted-magenta\">Save £300</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.82 (foreground color: #e5006d, background color: #e9eaeb, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 754,
+            "y": 1780,
+            "width": 68,
+            "height": 17
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"1\"][aria-hidden=\"false\"] > div > .d-block.h-100[data-scategory=\"COM\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-text > p > strong > .redacted-magenta",
+          "html": "<span class=\"redacted-magenta\">Save £200!</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.82 (foreground color: #e5006d, background color: #e9eaeb, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 399,
+            "y": 2204,
+            "width": 71,
+            "height": 17
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"2\"][aria-hidden=\"false\"] > div > .d-block.h-100[data-scategory=\"WM\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-text > p > strong > .redacted-magenta",
+          "html": "<span class=\"redacted-magenta\">Save £50 now. Get free recycling too!</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.82 (foreground color: #e5006d, background color: #e9eaeb, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 754,
+            "y": 2204,
+            "width": 231,
+            "height": 17
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"3\"][aria-hidden=\"false\"] > div > .d-block.h-100[data-scategory=\"HB\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-text > p > strong > .redacted-magenta",
+          "html": "<span class=\"redacted-magenta\">WEDDING10CSWN</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.82 (foreground color: #e5006d, background color: #e9eaeb, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 1170,
+            "y": 2204,
+            "width": 114,
+            "height": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "description": "Ensure the order of headings is semantically correct",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 3,
+      "drawable": 3,
+      "documentScoped": false,
+      "global": true,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".slick-current.slick-active[data-slick-index=\"0\"] > div > .d-block.h-100[data-scategory=\"WM\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-title.mb-0 > h4",
+          "html": "<h4 class=\"mb-0\">Shop the Dyson Cyclone V10 Total Clean</h4>",
+          "failureSummary": "Fix any of the following:\n  Heading order invalid",
+          "global": false,
+          "box": {
+            "x": 44,
+            "y": 1758,
+            "width": 291,
+            "height": 20
+          }
+        },
+        {
+          "selector": ".slick-current.slick-active[data-slick-index=\"0\"] > div > .d-block.h-100[data-scategory=\"ST\"] > .pt-0.slide.h-100 > .slide-inner.card.h-100 > .card-body.px-3.amp-card-block-body > .card-content.text-left > .card-title.mb-0 > h4",
+          "html": "<h4 class=\"mb-0\">Not for you?</h4>",
+          "failureSummary": "Fix any of the following:\n  Heading order invalid",
+          "global": false,
+          "box": {
+            "x": 44,
+            "y": 2182,
+            "width": 291,
+            "height": 20
+          }
+        },
+        {
+          "selector": ".justify-content-flex-start.text-align-left.flex-column:nth-child(1) > h5",
+          "html": "<h5>Help &amp; support</h5>",
+          "failureSummary": "Fix any of the following:\n  Heading order invalid",
+          "global": true,
+          "box": {
+            "x": 224,
+            "y": 4686,
+            "width": 92,
+            "height": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag111"
+      ],
+      "effort": 1,
+      "effortAssumed": false,
+      "instances": 2,
+      "drawable": 2,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".amplience-featured-products.col-lg-6.mb-4:nth-child(1) > .main-wrapper.overflow-hidden.flex-column > .p-4.pb-0.align-items-center > .icon-circle.icon-purple.mr-3 > img",
+          "html": "<img src=\"https://redacted/\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "global": false,
+          "box": {
+            "x": 83,
+            "y": 2474,
+            "width": 54,
+            "height": 54
+          }
+        },
+        {
+          "selector": ".amplience-featured-products.col-lg-6.mb-4:nth-child(2) > .main-wrapper.overflow-hidden.flex-column > .p-4.pb-0.align-items-center > .icon-circle.icon-purple.mr-3 > img",
+          "html": "<img src=\"https://redacted/\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "global": false,
+          "box": {
+            "x": 760,
+            "y": 2474,
+            "width": 54,
+            "height": 54
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "help": "Alternative text of images should not be repeated as text",
+      "description": "Ensure image alternative is not repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 2,
+      "effortAssumed": true,
+      "instances": 6,
+      "drawable": 6,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".slick-current.slick-active[data-slick-index=\"0\"] > div > .slide > a[data-scategory=\"VS\"] > div:nth-child(1) > div > .categories-image > .handle-target > .top-category-img[alt=\"TVs\"][width=\"100\"]",
+          "html": "<img class=\"top-category-img lazyloaded\" width=\"100\" height=\"100\" src=\"https://redacted/\" data-src=\"https://redacted/\" alt=\"TVs\">",
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+          "global": false,
+          "box": {
+            "x": 78,
+            "y": 1089,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"1\"][aria-hidden=\"false\"] > div > .slide > a[data-scategory=\"COM\"] > div:nth-child(1) > div > .categories-image > .handle-target > .top-category-img[alt=\"Laptops\"][width=\"100\"]",
+          "html": "<img class=\"top-category-img lazyloaded\" width=\"100\" height=\"100\" src=\"https://redacted/\" data-src=\"https://redacted/\" alt=\"Laptops\">",
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+          "global": false,
+          "box": {
+            "x": 248,
+            "y": 1089,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"2\"][aria-hidden=\"false\"] > div > .slide > a[data-scategory=\"MOB\"] > div:nth-child(1) > div > .categories-image > .handle-target > .top-category-img[alt=\"Mobile phones\"][width=\"100\"]",
+          "html": "<img class=\"top-category-img lazyloaded\" width=\"100\" height=\"100\" src=\"https://redacted/\" data-src=\"https://redacted/\" alt=\"Mobile phones\">",
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+          "global": false,
+          "box": {
+            "x": 418,
+            "y": 1089,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"4\"][aria-hidden=\"false\"] > div > .slide > a[data-scategory=\"WM\"] > div:nth-child(1) > div > .categories-image > .handle-target > .top-category-img[alt=\"Laundry\"][width=\"100\"]",
+          "html": "<img class=\"top-category-img lazyloaded\" width=\"100\" height=\"100\" src=\"https://redacted/\" data-src=\"https://redacted/\" alt=\"Laundry\">",
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+          "global": false,
+          "box": {
+            "x": 758,
+            "y": 1089,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"5\"][aria-hidden=\"false\"] > div > .slide > a[data-scategory=\"REF\"] > div:nth-child(1) > div > .categories-image > .handle-target > .top-category-img[alt=\"Fridge freezers\"][width=\"100\"]",
+          "html": "<img class=\"top-category-img lazyloaded\" width=\"100\" height=\"100\" src=\"https://redacted/\" data-src=\"https://redacted/\" alt=\"Fridge freezers\">",
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+          "global": false,
+          "box": {
+            "x": 928,
+            "y": 1089,
+            "width": 100,
+            "height": 100
+          }
+        },
+        {
+          "selector": ".slick-active[data-slick-index=\"6\"][aria-hidden=\"false\"] > div > .slide > a[data-scategory=\"HB\"] > div:nth-child(1) > div > .categories-image > .handle-target > .top-category-img[alt=\"Health & beauty\"][width=\"100\"]",
+          "html": "<img class=\"top-category-img lazyloaded\" width=\"100\" height=\"100\" src=\"https://redacted/\" data-src=\"https://redacted/\" alt=\"Health &amp; beauty\">",
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+          "global": false,
+          "box": {
+            "x": 1098,
+            "y": 1089,
+            "width": 100,
+            "height": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "label-title-only",
+      "impact": "serious",
+      "help": "Form elements should have a visible label",
+      "description": "Ensure that every form element has a visible label and is not solely labeled using hidden labels, or the title or aria-describedby attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/label-title-only?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 2,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": true,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".col-xl-4 > .site-search.app-search > .simpleSearch[role=\"search\"][action=\"/search\"] > .search-field-container > .search-field.pr-0[type=\"search\"]",
+          "html": "<input id=\"Search\" class=\"form-control search-field pr-0\" type=\"search\" name=\"q\" value=\"\" placeholder=\"Search our products, brands &amp; services\" role=\"combobox\" aria-haspopup=\"listbox\" aria-owns=\"search-results\" aria-expanded=\"false\" aria-autocomplete=\"list\" aria-activedescendant=\"\" aria-controls=\"search-results\" aria-describedby=\"Enter Keyword or Item No.\" autocomplete=\"off\" data-input-lbl=\"Enter Keyword or Item No.\" data-searchval=\"\">",
+          "failureSummary": "Fix all of the following:\n  Only title used to generate label for form element",
+          "global": true,
+          "box": {
+            "x": 171,
+            "y": 104,
+            "width": 435,
+            "height": 44
+          }
+        }
+      ]
+    },
+    {
+      "id": "landmark-contentinfo-is-top-level",
+      "impact": "moderate",
+      "help": "Contentinfo landmark should not be contained in another landmark",
+      "description": "Ensure the contentinfo landmark is at top level",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-contentinfo-is-top-level?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 2,
+      "drawable": 2,
+      "documentScoped": false,
+      "global": true,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "#footer-perks > footer",
+          "html": "<footer id=\"version-2\" class=\"d-flex flex-column pb-0\">",
+          "failureSummary": "Fix any of the following:\n  The contentinfo landmark is contained in another landmark.",
+          "global": true,
+          "box": {
+            "x": 0,
+            "y": 4397,
+            "width": 1440,
+            "height": 240
+          }
+        },
+        {
+          "selector": ".content-asset:nth-child(2) > footer",
+          "html": "<footer id=\"version-2\" class=\"d-flex flex-column pb-0\">",
+          "failureSummary": "Fix any of the following:\n  The contentinfo landmark is contained in another landmark.",
+          "global": true,
+          "box": {
+            "x": 0,
+            "y": 4637,
+            "width": 1440,
+            "height": 506
+          }
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-contentinfo",
+      "impact": "moderate",
+      "help": "Document should not have more than one contentinfo landmark",
+      "description": "Ensure the document has at most one contentinfo landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-contentinfo?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": true,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "#footercontent",
+          "html": "<footer id=\"footercontent\" class=\"py-0\">",
+          "failureSummary": "Fix any of the following:\n  Document has more than one contentinfo landmark",
+          "global": true,
+          "box": {
+            "x": 0,
+            "y": 4397,
+            "width": 1440,
+            "height": 746
+          }
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "description": "Ensure landmarks are unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": true,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "#footercontent",
+          "html": "<footer id=\"footercontent\" class=\"py-0\">",
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable",
+          "global": true,
+          "box": {
+            "x": 0,
+            "y": 4397,
+            "width": 1440,
+            "height": 746
+          }
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "description": "Ensure that lists are structured correctly",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/list?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag131"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".plp-credit-infmtn",
+          "html": "<ul class=\"plp-credit-infmtn float-left w-100\">",
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: h3",
+          "global": false,
+          "box": {
+            "x": 43,
+            "y": 2977,
+            "width": 1354,
+            "height": 94
+          }
+        }
+      ]
+    },
+    {
+      "id": "meta-viewport",
+      "impact": "critical",
+      "help": "Zooming and scaling must not be disabled",
+      "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag144"
+      ],
+      "effort": 1,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 0,
+      "documentScoped": false,
+      "global": false,
+      "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1\">",
+      "selector": "meta[name=\"viewport\"]",
+      "nodes": []
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "help": "Page should contain a level-one heading",
+      "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/page-has-heading-one?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 0,
+      "documentScoped": true,
+      "global": true,
+      "html": "<html lang=\"en\">",
+      "selector": "html",
+      "nodes": []
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "description": "Ensure all page content is contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 2,
+      "drawable": 2,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".amp-messaging-text > p",
+          "html": "<p><a href=\"/store-finder\">Take it home today with free order &amp; collect in as little as an hour! Subject to availability</a></p>",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 43,
+            "y": 9,
+            "width": 1322,
+            "height": 21
+          }
+        },
+        {
+          "selector": ".top-header-help-section",
+          "html": "<div class=\"top-header-help-section\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 0,
+            "y": 39,
+            "width": 1440,
+            "height": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "tabindex",
+      "impact": "serious",
+      "help": "Elements should not have tabindex greater than zero",
+      "description": "Ensure tabindex attribute values are not greater than 0",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/tabindex?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 2,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 0,
+      "documentScoped": false,
+      "global": false,
+      "html": "<a href=\"#maincontent\" class=\"skip-to-main-content\" tabindex=\"1\" data-datalayer-config=\"{&quot;destination&quot;:{&quot;path&quot;:&quot;&quot;,&quot;url&quot;:&quot;#maincontent&quot;},&quot;locatorComponent&quot;:{&quot;path&quot;:&quot;&quot;,&quot;position&quot;:0,&quot;section&quot;:&quot;&quot;},&quot;name&quot;:&quot;skip-to-main-content&quot;,&quot;text&quot;:&quot;Skip to main content&quot;,&quot;type&quot;:&quot;link&quot;,&quot;variant&quot;:{&quot;experience&quot;:&quot;desktop&quot;,&quot;name&quot;:&quot;&quot;}}\">",
+      "selector": ".skip-to-main-content",
+      "nodes": []
+    }
+  ]
+}

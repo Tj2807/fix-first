@@ -1,0 +1,373 @@
+{
+  "sector": "travel",
+  "label": "Travel",
+  "capturedAt": "2026-08-04",
+  "engine": "axe-core",
+  "engineVersion": "4.10.3",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "image": {
+    "src": "/shots/travel.jpg",
+    "width": 1440,
+    "height": 4053
+  },
+  "totals": {
+    "rules": 7,
+    "instances": 18,
+    "critical": 4
+  },
+  "violations": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-attr?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "effort": 2,
+      "effortAssumed": false,
+      "instances": 5,
+      "drawable": 5,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".ng-tns-c896518535-0.am-dropdown-btn[aria-haspopup=\"listbox\"]",
+          "html": "<div _ngcontent-ng-c896518535=\"\" class=\"ng-tns-c896518535-0 am-dropdown-btn d-block ng-star-inserted\" aria-haspopup=\"listbox\" aria-expanded=\"false\" aria-pressed=\"false\">",
+          "failureSummary": "Fix all of the following:\n  ARIA attributes are not allowed: aria-expanded=\"false\", aria-pressed=\"false\"",
+          "global": false,
+          "box": {
+            "x": 130,
+            "y": 54,
+            "width": 110,
+            "height": 46
+          }
+        },
+        {
+          "selector": ".ff-top-navbar__button--railpass",
+          "html": "<button _ngcontent-ng-c3336352925=\"\" aria-selected=\"false\" class=\"ff-top-navbar__button d-lg-block am-btn p-0 ff-top-navbar__button--railpass ng-star-inserted\" role=\"link\" aria-label=\"Rail Passes\"> Rail Passes </button>",
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\"",
+          "global": false,
+          "box": {
+            "x": 240,
+            "y": 54,
+            "width": 110,
+            "height": 46
+          }
+        },
+        {
+          "selector": ".autotrain",
+          "html": "<a _ngcontent-ng-c3336352925=\"\" aria-selected=\"false\" class=\"ff-top-navbar__button autotrain am-btn ng-star-inserted\" href=\"/auto-train-experience\" aria-label=\"Auto Train\">Auto Train </a>",
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\"",
+          "global": false,
+          "box": {
+            "x": 350,
+            "y": 54,
+            "width": 110,
+            "height": 46
+          }
+        },
+        {
+          "selector": "#am-form-field-control-4",
+          "html": "<input _ngcontent-ng-c3336352925=\"\" autocomplete=\"off\" aminputnew=\"\" amt-auto-test-id=\"fare-finder-depart-date-oneway\" data-julie=\"departdisplay_booking_oneway\" required=\"\" class=\"ng-trim-ignore departed-picker [&amp;.ng-invalid.ng-touched]:ads-text-red [&amp;.ng-invalid.ng-touched]:border-destructive [&amp;.ng-invalid.ng-touched]:focus-visible:ring-destructive ads-bg-transparent ads-border-0 ads-box-border ads-flex ads-font-normal ads-md:ads-text-sm ads-min-h-8 ads-p-0 ads-peer ads-text-base ads-text-hoffman-blue ads-w-full disabled:ads-cursor-not-allowed disabled:ads-opacity-50 focus-visible",
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\"",
+          "global": false,
+          "box": {
+            "x": 815,
+            "y": 168,
+            "width": 117,
+            "height": 45
+          }
+        },
+        {
+          "selector": ".ng-tns-c896518535-2.am-dropdown-btn[aria-haspopup=\"menu\"]",
+          "html": "<div _ngcontent-ng-c896518535=\"\" class=\"ng-tns-c896518535-2 am-dropdown-btn d-block ng-star-inserted\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-pressed=\"false\">",
+          "failureSummary": "Fix all of the following:\n  ARIA attributes are not allowed: aria-expanded=\"false\", aria-pressed=\"false\"",
+          "global": false,
+          "box": {
+            "x": 130,
+            "y": 269,
+            "width": 140,
+            "height": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-children?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag131"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".tab-container",
+          "html": "<div _ngcontent-ng-c3336352925=\"\" role=\"tablist\" class=\"tab-container\" aria-label=\"\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: [role=link], a[aria-label], div[aria-haspopup]",
+          "global": false,
+          "box": {
+            "x": 80,
+            "y": 54,
+            "width": 1280,
+            "height": 46
+          }
+        }
+      ]
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "impact": "critical",
+      "help": "ARIA attributes must conform to valid values",
+      "description": "Ensure all ARIA attributes have valid values",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-valid-attr-value?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "effort": 2,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "#tabs-3562391498-item-19ba9bfee1-tab",
+          "html": "<li role=\"tab\" id=\"tabs-3562391498-item-19ba9bfee1-tab\" class=\"cmp-tabs__tab cmp-tabs__tab--active\" aria-controls=\"tabs-3562391498-item-19ba9bfee1-tabpanel\" tabindex=\"0\" data-cmp-hook-tabs=\"tab\" aria-selected=\"true\">Seating</li>",
+          "failureSummary": "Fix all of the following:\n  Invalid ARIA attribute value: aria-controls=\"tabs-3562391498-item-19ba9bfee1-tabpanel\"",
+          "global": false,
+          "box": {
+            "x": 177,
+            "y": 1434,
+            "width": 57,
+            "height": 37
+          }
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "effort": 2,
+      "effortAssumed": false,
+      "instances": 5,
+      "drawable": 5,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "#usepoints",
+          "html": "<small _ngcontent-ng-c3336352925=\"\" id=\"usepoints\" class=\"opacity-80\">Use Points</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.22 (foreground color: #607681, background color: #f1f1f1, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 991,
+            "y": 127,
+            "width": 69,
+            "height": 19
+          }
+        },
+        {
+          "selector": "#am-label-3",
+          "html": "<label amlabelnew=\"\" class=\"!tw-left-px !tw-text-ada-gray !tw-opacity-75 after:!tw-content-[''] !tw-top-4 !tw-text-lg -ads-top-1 [&amp;.ng-invalid.ng-touched]:ads-redacted-red [&amp;:has([amInput].ng-invalid.ng-touched)]:ads-redacted-red [&amp;:has([amInput]:disabled)]:ads-cursor-not-allowed [&amp;:has([amInput]:disabled)]:ads-opacity-70 [&amp;&gt;[amInput]]:ads-my-1 ads-absolute ads-leading-none ads-left-0 ads-text-sm ads-transition-all group-data-[error=true]:ads-text-red group-data-[filled=true]:!-ads-top-1 group-data-[filled=true]:!ads-text-button-blue group-data-[filled=true]:!ads-text-sm",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.89 (foreground color: #969898, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 139,
+            "y": 184,
+            "width": 46,
+            "height": 18
+          }
+        },
+        {
+          "selector": "#am-label-4",
+          "html": "<label amlabelnew=\"\" class=\"!tw-left-px !tw-text-ada-gray !tw-opacity-75 after:!tw-content-[''] !tw-top-4 !tw-text-lg -ads-top-1 [&amp;.ng-invalid.ng-touched]:ads-redacted-red [&amp;:has([amInput].ng-invalid.ng-touched)]:ads-redacted-red [&amp;:has([amInput]:disabled)]:ads-cursor-not-allowed [&amp;:has([amInput]:disabled)]:ads-opacity-70 [&amp;&gt;[amInput]]:ads-my-1 ads-absolute ads-leading-none ads-left-0 ads-text-sm ads-transition-all group-data-[error=true]:ads-text-red group-data-[filled=true]:!-ads-top-1 group-data-[filled=true]:!ads-text-button-blue group-data-[filled=true]:!ads-text-sm",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.89 (foreground color: #969898, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 470,
+            "y": 184,
+            "width": 23,
+            "height": 18
+          }
+        },
+        {
+          "selector": "#am-label-0",
+          "html": "<label _ngcontent-ng-c3336352925=\"\" amlabelnew=\"\" class=\"!tw-left-3 !tw-text-ada-gray after:!tw-content-[''] !tw-top-2.5 !tw-text-base tw-font-light !tw-opacity-75 md:!tw-top-4 md:!tw-text-md md:!tw-font-normal -ads-top-1 [&amp;.ng-invalid.ng-touched]:ads-redacted-red [&amp;:has([amInput].ng-invalid.ng-touched)]:ads-redacted-red [&amp;:has([amInput]:disabled)]:ads-cursor-not-allowed [&amp;:has([amInput]:disabled)]:ads-opacity-70 [&amp;&gt;[amInput]]:ads-my-1 ads-absolute ads-leading-none ads-left-0 ads-text-sm ads-transition-all group-data-[error=true]:ads-text-red group-data-[filled=true]:!-a",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.89 (foreground color: #969898, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 820,
+            "y": 181,
+            "width": 93,
+            "height": 16
+          }
+        },
+        {
+          "selector": ".tw-whitespace-nowrap",
+          "html": "<button _ngcontent-ng-c3336352925=\"\" class=\"d-block w-100 bg-transparent tw-whitespace-nowrap tw-text-left !tw-text-base tw-font-light !tw-text-ada-gray !tw-opacity-75 md:!tw-text-md md:!tw-font-normal\"> Return Date </button>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.89 (foreground color: #969898, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "global": false,
+          "box": {
+            "x": 961,
+            "y": 162,
+            "width": 141,
+            "height": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag111"
+      ],
+      "effort": 1,
+      "effortAssumed": false,
+      "instances": 1,
+      "drawable": 1,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": ".text-with-image__img",
+          "html": "<img class=\"text-with-image__img\" src=\"https://redacted/\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "global": false,
+          "box": {
+            "x": 641,
+            "y": 1915,
+            "width": 624,
+            "height": 416
+          }
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "help": "Interactive controls must not be nested",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/nested-interactive?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 2,
+      "drawable": 2,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "#redeemPoints-checkbox-checkbox",
+          "html": "<am-checkbox-new _ngcontent-ng-c3336352925=\"\" formcontrolname=\"redeemPoints\" id=\"redeemPoints-checkbox-checkbox\" amt-auto-test-id=\"fare-finder-redeem-points\" variant=\"toggle\" class=\"toggle-checkbox ml-2 ads-group ads-leading-[inherit] ads-min-h-4.5 ads-min-w-4.5 ads-mr-2.5 ads-relative am-gap-2.5 ng-untouched ng-pristine ng-valid\" role=\"switch\" tabindex=\"0\" aria-checked=\"false\" data-state=\"unchecked\" data-focus-visible=\"false\" data-focus=\"false\" data-disabled=\"false\" aria-labelledby=\"usepoints\">",
+          "failureSummary": "Fix any of the following:\n  Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden=\"true\")",
+          "global": false,
+          "box": {
+            "x": 1070,
+            "y": 130,
+            "width": 30,
+            "height": 19
+          }
+        },
+        {
+          "selector": "#needAssistance-checkbox",
+          "html": "<am-checkbox-new _ngcontent-ng-c3336352925=\"\" id=\"needAssistance-checkbox\" labelclassname=\"font-weight-normal\" formcontrolname=\"needAssistance\" amt-auto-test-id=\"assistance-checkbox\" aria-labelledby=\"needAssistance\" class=\"font-light mb-0 assistanceCheck ads-group ads-leading-[inherit] ads-min-h-4.5 ads-min-w-4.5 ads-mr-2.5 ads-relative am-gap-2.5 ng-untouched ng-pristine ng-valid\" role=\"checkbox\" tabindex=\"0\" aria-checked=\"false\" data-state=\"unchecked\" data-focus-visible=\"false\" data-focus=\"false\" data-disabled=\"false\">",
+          "failureSummary": "Fix any of the following:\n  Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden=\"true\")",
+          "global": false,
+          "box": {
+            "x": 280,
+            "y": 286,
+            "width": 18,
+            "height": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "description": "Ensure all page content is contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "effort": 3,
+      "effortAssumed": false,
+      "instances": 3,
+      "drawable": 2,
+      "documentScoped": false,
+      "global": false,
+      "html": null,
+      "selector": null,
+      "nodes": [
+        {
+          "selector": "#teaser-6af2580e39 > .cmp-teaser__content",
+          "html": "<div class=\"cmp-teaser__content\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 386,
+            "y": 3198,
+            "width": 902,
+            "height": 48
+          }
+        },
+        {
+          "selector": "img[alt=\"redacted Guest Rewards logo\"]",
+          "html": "<img src=\"/content/experience-fragments/redactedonebase/us/en/site/join-redacted-guest-rewards-banner/master/_jcr_content/root/container/teaser.coreimg.svg/1776358395165/redacted-guest-rewards-1.svg\" class=\"cmp-image__image\" itemprop=\"contentUrl\" alt=\"redacted Guest Rewards logo\" title=\"redacted Guest Rewards Horizontal White Logo\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "global": false,
+          "box": {
+            "x": 152,
+            "y": 3206,
+            "width": 234,
+            "height": 40
+          }
+        }
+      ]
+    }
+  ]
+}
